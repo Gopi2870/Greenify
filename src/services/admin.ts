@@ -66,3 +66,28 @@ export async function setAccountStatus(
     throw new AppError(error.message, "UNKNOWN_ERROR", undefined, error);
   }
 }
+
+import type { UserRole } from "@/services/auth";
+
+export async function assignUserRole(userId: string, role: UserRole): Promise<void> {
+  const { data: userData, error: userError } = await supabase.auth.getUser();
+  if (userError || !userData.user) {
+    throw new AppError("Authentication required", "AUTH_ERROR", 401, userError);
+  }
+
+  const { error } = await (supabase as unknown as {
+    from: (table: string) => {
+      upsert: (values: Record<string, unknown>) => Promise<{ error: { message: string } | null }>;
+    };
+  })
+    .from("user_roles")
+    .upsert({
+      user_id: userId,
+      role,
+      assigned_by: userData.user.id,
+    });
+
+  if (error) {
+    throw new AppError(error.message, "UNKNOWN_ERROR", undefined, error);
+  }
+}
