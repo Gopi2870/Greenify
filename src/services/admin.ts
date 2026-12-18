@@ -165,3 +165,33 @@ export async function escalateReportPriority(
     throw new AppError(error.message, "UNKNOWN_ERROR", undefined, error);
   }
 }
+
+export async function recordAuditLog(
+  action: string,
+  entityType: string,
+  entityId?: string,
+  metadata: Record<string, unknown> = {}
+): Promise<void> {
+  const { data: userData, error: userError } = await supabase.auth.getUser();
+  if (userError || !userData.user) {
+    throw new AppError("Authentication required", "AUTH_ERROR", 401, userError);
+  }
+
+  const { error } = await (supabase as unknown as {
+    from: (table: string) => {
+      insert: (values: Record<string, unknown>) => Promise<{ error: { message: string } | null }>;
+    };
+  })
+    .from("audit_logs")
+    .insert({
+      actor_id: userData.user.id,
+      action,
+      entity_type: entityType,
+      entity_id: entityId ?? null,
+      metadata,
+    });
+
+  if (error) {
+    throw new AppError(error.message, "UNKNOWN_ERROR", undefined, error);
+  }
+}
