@@ -97,4 +97,5 @@
 | 093 | Improve database query performance and indexing | `feature/greenify-pr-093-db-indexes` | `9f83c8d` | https://github.com/Gopi2870/Greenify/pull/93 | Created | Merged |
 | 094 | Add comprehensive integration tests | `feature/greenify-pr-094-integration-tests` | `5cd8f6a` | https://github.com/Gopi2870/Greenify/pull/94 | Created | Merged |
 | 095 | Add end-to-end testing for all four user roles | `feature/greenify-pr-095-e2e-roles` | `d3441ec` | https://github.com/Gopi2870/Greenify/pull/95 | Created | Merged |
-| 096 | Improve accessibility and keyboard navigation | `feature/greenify-pr-096-accessibility` | Pending | Pending | In Progress | Pending |
+| 096 | Improve accessibility and keyboard navigation | `feature/greenify-pr-096-accessibility` | `74d42b6` | https://github.com/Gopi2870/Greenify/pull/96 | Created | Merged |
+| 097 | Implement resilient network and offline-error handling | `feature/greenify-pr-097-network-resilience` | Pending | Pending | In Progress | Pending |
