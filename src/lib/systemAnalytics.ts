@@ -44,3 +44,20 @@ export function computeHotspotTrends(
     .map(([date, count]) => ({ date, count }))
     .sort((a, b) => a.date.localeCompare(b.date));
 }
+
+export interface OperationalSummary {
+  totalReports: number;
+  resolutionRatePercent: number;
+  topCategory: string | null;
+}
+
+export function buildOperationalSummary(
+  reports: Pick<WasteReportRecord, "category" | "status">[]
+): OperationalSummary {
+  const breakdown = computeCategoryBreakdown(reports);
+  return {
+    totalReports: reports.length,
+    resolutionRatePercent: computeResolutionRate(reports),
+    topCategory: breakdown[0]?.category ?? null,
+  };
+}
