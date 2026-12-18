@@ -144,3 +144,12 @@ export function sortStopsByNearest<T extends Pick<GeoReportCandidate, "latitude"
       return dA - dB;
     });
 }
+
+export function findNearestReport<T extends Pick<GeoReportCandidate, "latitude" | "longitude">>(
+  latitude: number,
+  longitude: number,
+  reports: T[]
+): T | null {
+  const sorted = sortStopsByNearest(latitude, longitude, reports);
+  return sorted[0] ?? null;
+}

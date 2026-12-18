@@ -67,4 +67,5 @@
 | 063 | Implement geographic report clustering | `feature/greenify-pr-063-geo-clustering` | `8981424` | https://github.com/Gopi2870/Greenify/pull/63 | Created | Merged |
 | 064 | Build region-based pollution visualization | `feature/greenify-pr-064-region-pollution` | `0d96e94` | https://github.com/Gopi2870/Greenify/pull/64 | Created | Merged |
 | 065 | Implement location-based task filtering | `feature/greenify-pr-065-location-filtering` | `2ff8471` | https://github.com/Gopi2870/Greenify/pull/65 | Created | Merged |
-| 066 | Improve worker navigation and route presentation | `feature/greenify-pr-066-route-presentation` | Pending | Pending | In Progress | Pending |
+| 066 | Improve worker navigation and route presentation | `feature/greenify-pr-066-route-presentation` | `3158c98` | https://github.com/Gopi2870/Greenify/pull/66 | Created | Merged |
+| 067 | Add map-based report selection | `feature/greenify-pr-067-map-selection` | Pending | Pending | In Progress | Pending |
