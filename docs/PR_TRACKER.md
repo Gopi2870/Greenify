@@ -37,4 +37,5 @@
 | 033 | Build detailed report inspection | `feature/greenify-pr-033-report-inspection` | `8bbecd9` | https://github.com/Gopi2870/Greenify/pull/33 | Created | Merged |
 | 034 | Implement approve and reject operations | `feature/greenify-pr-034-approve-reject` | `6b5cbee` | https://github.com/Gopi2870/Greenify/pull/34 | Created | Merged |
 | 035 | Add rejection reasons and verification notes | `feature/greenify-pr-035-verification-notes` | `665c916` | https://github.com/Gopi2870/Greenify/pull/35 | Created | Merged |
-| 036 | Implement geographic report validation | `feature/greenify-pr-036-geo-validation` | Pending | Pending | In Progress | Pending |
+| 036 | Implement geographic report validation | `feature/greenify-pr-036-geo-validation` | `954ecae` | https://github.com/Gopi2870/Greenify/pull/36 | Created | Merged |
+| 037 | Add priority and severity classification | `feature/greenify-pr-037-priority-classification` | Pending | Pending | In Progress | Pending |
