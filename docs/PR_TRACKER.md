@@ -85,4 +85,5 @@
 | 081 | Implement centralized in-app notifications | `feature/greenify-pr-081-notifications` | `5a203a8` | https://github.com/Gopi2870/Greenify/pull/81 | Created | Merged |
 | 082 | Add report status notifications | `feature/greenify-pr-082-report-notifications` | `6387f93` | https://github.com/Gopi2870/Greenify/pull/82 | Created | Merged |
 | 083 | Add worker task assignment notifications | `feature/greenify-pr-083-worker-notifications` | `2fd1b2f` | https://github.com/Gopi2870/Greenify/pull/83 | Created | Merged |
-| 084 | Implement notification preferences | `feature/greenify-pr-084-notification-prefs` | Pending | Pending | In Progress | Pending |
+| 084 | Implement notification preferences | `feature/greenify-pr-084-notification-prefs` | `7ab3a1a` | https://github.com/Gopi2870/Greenify/pull/84 | Created | Merged |
+| 085 | Build email notification integration with configurable providers | `feature/greenify-pr-085-email-provider` | Pending | Pending | In Progress | Pending |
