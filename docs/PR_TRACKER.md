@@ -74,4 +74,5 @@
 | 070 | Add location accuracy validation and GPS failure handling | `feature/greenify-pr-070-gps-accuracy` | `e21e4fb` | https://github.com/Gopi2870/Greenify/pull/70 | Created | Merged |
 | 071 | Implement a secure citizen reward ledger | `feature/greenify-pr-071-reward-ledger` | `1f9c974` | https://github.com/Gopi2870/Greenify/pull/71 | Created | Merged |
 | 072 | Build wallet balance and transaction history | `feature/greenify-pr-072-wallet-history` | `35ac629` | https://github.com/Gopi2870/Greenify/pull/72 | Created | Merged |
-| 073 | Implement reward eligibility rules | `feature/greenify-pr-073-reward-rules` | Pending | Pending | In Progress | Pending |
+| 073 | Implement reward eligibility rules | `feature/greenify-pr-073-reward-rules` | `8ef01c6` | https://github.com/Gopi2870/Greenify/pull/73 | Created | Merged |
+| 074 | Connect verified cleanup events to reward issuance | `feature/greenify-pr-074-reward-issuance` | Pending | Pending | In Progress | Pending |
