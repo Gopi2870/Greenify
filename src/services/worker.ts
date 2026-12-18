@@ -132,3 +132,28 @@ export async function submitBeforePhoto(taskId: string, photoUrl: string): Promi
 
   return data;
 }
+
+export async function submitAfterPhoto(taskId: string, photoUrl: string): Promise<CleanupTaskRecord> {
+  const { data, error } = await (supabase as unknown as {
+    from: (table: string) => {
+      update: (values: Record<string, unknown>) => {
+        eq: (col: string, val: string) => {
+          select: () => {
+            single: () => Promise<{ data: CleanupTaskRecord | null; error: { message: string } | null }>;
+          };
+        };
+      };
+    };
+  })
+    .from("cleanup_tasks")
+    .update({ after_photo_url: photoUrl })
+    .eq("id", taskId)
+    .select()
+    .single();
+
+  if (error || !data) {
+    throw new AppError(error?.message ?? "Failed to save after-cleanup photo", "UNKNOWN_ERROR", undefined, error);
+  }
+
+  return data;
+}
