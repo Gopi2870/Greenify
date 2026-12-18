@@ -41,3 +41,24 @@ export function findPotentialDuplicates<T extends GeoReportCandidate>(
     return haversineDistanceMeters(target.latitude, target.longitude, item.latitude, item.longitude) <= radiusMeters;
   });
 }
+
+export interface GeoBounds {
+  minLat: number;
+  maxLat: number;
+  minLon: number;
+  maxLon: number;
+}
+
+export function isWithinServiceBounds(
+  latitude: number | null,
+  longitude: number | null,
+  bounds: GeoBounds
+): boolean {
+  if (latitude === null || longitude === null) return false;
+  return (
+    latitude >= bounds.minLat &&
+    latitude <= bounds.maxLat &&
+    longitude >= bounds.minLon &&
+    longitude <= bounds.maxLon
+  );
+}
