@@ -71,3 +71,34 @@ export function estimateTravelMinutes(distanceMeters: number, speedKmh = 25): nu
   if (distanceMeters <= 0 || speedKmh <= 0) return 0;
   return Math.max(1, Math.round((distanceMeters / 1000 / speedKmh) * 60));
 }
+
+export interface ReportCluster<T extends GeoReportCandidate> {
+  centerLat: number;
+  centerLon: number;
+  items: T[];
+}
+
+export function clusterReportsByRadius<T extends GeoReportCandidate>(
+  reports: T[],
+  radiusMeters = 250
+): ReportCluster<T>[] {
+  const clusters: ReportCluster<T>[] = [];
+  for (const report of reports) {
+    if (report.latitude === null || report.longitude === null) continue;
+    const match = clusters.find(
+      (c) =>
+        haversineDistanceMeters(c.centerLat, c.centerLon, report.latitude!, report.longitude!) <=
+        radiusMeters
+    );
+    if (match) {
+      match.items.push(report);
+    } else {
+      clusters.push({
+        centerLat: report.latitude,
+        centerLon: report.longitude,
+        items: [report],
+      });
+    }
+  }
+  return clusters;
+}
