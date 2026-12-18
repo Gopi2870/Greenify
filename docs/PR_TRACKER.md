@@ -71,4 +71,5 @@
 | 067 | Add map-based report selection | `feature/greenify-pr-067-map-selection` | `10e55a5` | https://github.com/Gopi2870/Greenify/pull/67 | Created | Merged |
 | 068 | Implement geographic boundaries and service zones | `feature/greenify-pr-068-service-zones` | `589581c` | https://github.com/Gopi2870/Greenify/pull/68 | Created | Merged |
 | 069 | Build cleanup coverage analytics | `feature/greenify-pr-069-coverage-analytics` | `a766ec8` | https://github.com/Gopi2870/Greenify/pull/69 | Created | Merged |
-| 070 | Add location accuracy validation and GPS failure handling | `feature/greenify-pr-070-gps-accuracy` | Pending | Pending | In Progress | Pending |
+| 070 | Add location accuracy validation and GPS failure handling | `feature/greenify-pr-070-gps-accuracy` | `e21e4fb` | https://github.com/Gopi2870/Greenify/pull/70 | Created | Merged |
+| 071 | Implement a secure citizen reward ledger | `feature/greenify-pr-071-reward-ledger` | Pending | Pending | In Progress | Pending |
