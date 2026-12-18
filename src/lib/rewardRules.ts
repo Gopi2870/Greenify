@@ -21,3 +21,13 @@ export function computeRewardPointsForCategory(category: WasteCategory): number 
 export function buildRewardIdempotencyKey(reportId: string): string {
   return `report_verified_${reportId}`;
 }
+
+export interface RewardCatalogItem {
+  id: string;
+  name: string;
+  pointsCost: number;
+}
+
+export function canRedeemPoints(balance: number, cost: number): boolean {
+  return balance >= cost && cost > 0;
+}

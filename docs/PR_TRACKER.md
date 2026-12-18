@@ -76,4 +76,5 @@
 | 072 | Build wallet balance and transaction history | `feature/greenify-pr-072-wallet-history` | `35ac629` | https://github.com/Gopi2870/Greenify/pull/72 | Created | Merged |
 | 073 | Implement reward eligibility rules | `feature/greenify-pr-073-reward-rules` | `8ef01c6` | https://github.com/Gopi2870/Greenify/pull/73 | Created | Merged |
 | 074 | Connect verified cleanup events to reward issuance | `feature/greenify-pr-074-reward-issuance` | `fcfd1f6` | https://github.com/Gopi2870/Greenify/pull/74 | Created | Merged |
-| 075 | Prevent duplicate reward issuance through idempotent transactions | `feature/greenify-pr-075-idempotent-rewards` | Pending | Pending | In Progress | Pending |
+| 075 | Prevent duplicate reward issuance through idempotent transactions | `feature/greenify-pr-075-idempotent-rewards` | `3d0f0c8` | https://github.com/Gopi2870/Greenify/pull/75 | Created | Merged |
+| 076 | Build reward redemption workflows | `feature/greenify-pr-076-reward-redemption` | Pending | Pending | In Progress | Pending |
