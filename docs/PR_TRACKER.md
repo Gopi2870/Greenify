@@ -27,4 +27,5 @@
 | 023 | Implement GPS coordinate capture with user consent | `feature/greenify-pr-023-gps-capture` | `2c9777c` | https://github.com/Gopi2870/Greenify/pull/23 | Created | Merged |
 | 024 | Build waste category management | `feature/greenify-pr-024-waste-categories` | `35dc466` | https://github.com/Gopi2870/Greenify/pull/24 | Created | Merged |
 | 025 | Implement report status tracking | `feature/greenify-pr-025-report-status` | `b1e1202` | https://github.com/Gopi2870/Greenify/pull/25 | Created | Merged |
-| 026 | Build citizen report history | `feature/greenify-pr-026-report-history` | Pending | Pending | In Progress | Pending |
+| 026 | Build citizen report history | `feature/greenify-pr-026-report-history` | `9dc7a9b` | https://github.com/Gopi2870/Greenify/pull/26 | Created | Merged |
+| 027 | Add duplicate report detection | `feature/greenify-pr-027-duplicate-detection` | Pending | Pending | In Progress | Pending |
