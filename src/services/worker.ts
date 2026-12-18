@@ -95,3 +95,15 @@ export function acceptTask(taskId: string): Promise<CleanupTaskRecord> {
 export function reportMissedTask(taskId: string, reason: string): Promise<CleanupTaskRecord> {
   return updateTaskStatus(taskId, "missed", reason);
 }
+
+export const WORKER_TASK_PROGRESS: Record<CleanupTaskStatus, number> = {
+  assigned: 20,
+  accepted: 45,
+  in_progress: 75,
+  completed: 100,
+  missed: 100,
+};
+
+export function startTask(taskId: string): Promise<CleanupTaskRecord> {
+  return updateTaskStatus(taskId, "in_progress");
+}
