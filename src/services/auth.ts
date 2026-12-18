@@ -1,7 +1,7 @@
 import type { AuthChangeEvent, Session, User } from "@supabase/supabase-js";
 import { supabase } from "@/integrations/supabase/client";
 import { AppError } from "@/lib/errors";
-import { signupSchema, emailSchema, type SignupInput } from "@/lib/validations";
+import { signupSchema, loginSchema, emailSchema, type SignupInput, type LoginInput } from "@/lib/validations";
 
 export type UserRole = "citizen" | "mediator" | "worker" | "admin";
 
@@ -28,6 +28,30 @@ export function subscribeToAuthChanges(
   return () => {
     data.subscription.unsubscribe();
   };
+}
+
+export async function signInWithEmail(input: LoginInput) {
+  const parsed = loginSchema.safeParse(input);
+  if (!parsed.success) {
+    throw new AppError(parsed.error.issues[0]?.message ?? "Invalid login credentials", "VALIDATION_ERROR");
+  }
+
+  const { data, error } = await supabase.auth.signInWithPassword({
+    email: parsed.data.email,
+    password: parsed.data.password,
+  });
+
+  if (error) {
+    throw new AppError(error.message, "AUTH_ERROR", undefined, error);
+  }
+  return data;
+}
+
+export async function signOut(): Promise<void> {
+  const { error } = await supabase.auth.signOut();
+  if (error) {
+    throw new AppError(error.message, "AUTH_ERROR", undefined, error);
+  }
 }
 
 export async function signUpWithEmail(input: SignupInput, emailRedirectTo?: string) {
