@@ -24,4 +24,5 @@
 | 020 | Add database RLS policies and authorization tests | `feature/greenify-pr-020-rls-auth-tests` | `e997b88` | https://github.com/Gopi2870/Greenify/pull/20 | Created | Merged |
 | 021 | Implement complete waste-report submission workflow | `feature/greenify-pr-021-report-submission` | `9187633` | https://github.com/Gopi2870/Greenify/pull/21 | Created | Merged |
 | 022 | Integrate secure photograph uploads with Supabase Storage | `feature/greenify-pr-022-storage-uploads` | `2d0380f` | https://github.com/Gopi2870/Greenify/pull/22 | Created | Merged |
-| 023 | Implement GPS coordinate capture with user consent | `feature/greenify-pr-023-gps-capture` | Pending | Pending | In Progress | Pending |
+| 023 | Implement GPS coordinate capture with user consent | `feature/greenify-pr-023-gps-capture` | `2c9777c` | https://github.com/Gopi2870/Greenify/pull/23 | Created | Merged |
+| 024 | Build waste category management | `feature/greenify-pr-024-waste-categories` | Pending | Pending | In Progress | Pending |
