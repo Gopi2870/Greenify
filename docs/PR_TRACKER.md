@@ -58,4 +58,5 @@
 | 054 | Implement municipal worker administration | `feature/greenify-pr-054-worker-admin` | `ea14549` | https://github.com/Gopi2870/Greenify/pull/54 | Created | Merged |
 | 055 | Build regional and zone management | `feature/greenify-pr-055-regions` | `10b2c9a` | https://github.com/Gopi2870/Greenify/pull/55 | Created | Merged |
 | 056 | Implement centralized task management | `feature/greenify-pr-056-task-management` | `808ec78` | https://github.com/Gopi2870/Greenify/pull/56 | Created | Merged |
-| 057 | Build report management and escalation controls | `feature/greenify-pr-057-report-escalation` | Pending | Pending | In Progress | Pending |
+| 057 | Build report management and escalation controls | `feature/greenify-pr-057-report-escalation` | `24b6a27` | https://github.com/Gopi2870/Greenify/pull/57 | Created | Merged |
+| 058 | Implement system-wide analytics | `feature/greenify-pr-058-system-analytics` | Pending | Pending | In Progress | Pending |
