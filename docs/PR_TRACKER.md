@@ -50,4 +50,5 @@
 | 046 | Add permission-controlled worker location updates | `feature/greenify-pr-046-worker-location` | `ed5371b` | https://github.com/Gopi2870/Greenify/pull/46 | Created | Merged |
 | 047 | Implement before-cleanup photograph submission | `feature/greenify-pr-047-before-photo` | `10a98f9` | https://github.com/Gopi2870/Greenify/pull/47 | Created | Merged |
 | 048 | Implement after-cleanup photograph submission | `feature/greenify-pr-048-after-photo` | `8a9419c` | https://github.com/Gopi2870/Greenify/pull/48 | Created | Merged |
-| 049 | Build task completion and verification workflow | `feature/greenify-pr-049-task-completion` | Pending | Pending | In Progress | Pending |
+| 049 | Build task completion and verification workflow | `feature/greenify-pr-049-task-completion` | `f0f9449` | https://github.com/Gopi2870/Greenify/pull/49 | Created | Merged |
+| 050 | Implement worker productivity and attendance reports | `feature/greenify-pr-050-worker-productivity` | Pending | Pending | In Progress | Pending |
