@@ -46,4 +46,5 @@
 | 042 | Implement worker task assignment retrieval | `feature/greenify-pr-042-worker-tasks` | `4a755a2` | https://github.com/Gopi2870/Greenify/pull/42 | Created | Merged |
 | 043 | Implement task acceptance and rejection workflows | `feature/greenify-pr-043-task-accept-reject` | `3a2ee9f` | https://github.com/Gopi2870/Greenify/pull/43 | Created | Merged |
 | 044 | Build task progress tracking | `feature/greenify-pr-044-task-progress` | `feae5be` | https://github.com/Gopi2870/Greenify/pull/44 | Created | Merged |
-| 045 | Implement Mapbox cleanup navigation | `feature/greenify-pr-045-mapbox-navigation` | Pending | Pending | In Progress | Pending |
+| 045 | Implement Mapbox cleanup navigation | `feature/greenify-pr-045-mapbox-navigation` | `28c23a4` | https://github.com/Gopi2870/Greenify/pull/45 | Created | Merged |
+| 046 | Add permission-controlled worker location updates | `feature/greenify-pr-046-worker-location` | Pending | Pending | In Progress | Pending |
