@@ -17,3 +17,7 @@ export function isEligibleForReward(status: ReportStatus): boolean {
 export function computeRewardPointsForCategory(category: WasteCategory): number {
   return CATEGORY_POINTS[category] ?? 15;
 }
+
+export function buildRewardIdempotencyKey(reportId: string): string {
+  return `report_verified_${reportId}`;
+}
