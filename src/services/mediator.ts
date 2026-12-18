@@ -118,3 +118,35 @@ export async function assignWorkerToReport(
 
   return data;
 }
+
+export interface VerificationRecord {
+  id: string;
+  report_id: string;
+  mediator_id: string;
+  decision: "approved" | "rejected";
+  rejection_reason: string | null;
+  notes: string | null;
+  created_at: string;
+}
+
+export async function getVerificationHistory(): Promise<VerificationRecord[]> {
+  const { data, error } = await (supabase as unknown as {
+    from: (table: string) => {
+      select: (cols: string) => {
+        order: (col: string, opts: { ascending: boolean }) => Promise<{
+          data: VerificationRecord[] | null;
+          error: { message: string } | null;
+        }>;
+      };
+    };
+  })
+    .from("report_verifications")
+    .select("*")
+    .order("created_at", { ascending: false });
+
+  if (error) {
+    throw new AppError(error.message, "UNKNOWN_ERROR", undefined, error);
+  }
+
+  return data ?? [];
+}
