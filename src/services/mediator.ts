@@ -84,3 +84,37 @@ export function approveReport(reportId: string): Promise<WasteReportRecord> {
 export function rejectReport(reportId: string): Promise<WasteReportRecord> {
   return updateReportStatus(reportId, "rejected");
 }
+
+export async function assignWorkerToReport(
+  reportId: string,
+  workerId: string,
+  priority = "medium"
+): Promise<{ id: string }> {
+  const { data: userData, error: userError } = await supabase.auth.getUser();
+  if (userError || !userData.user) {
+    throw new AppError("Authentication required", "AUTH_ERROR", 401, userError);
+  }
+
+  const { data, error } = await (supabase as unknown as {
+    from: (table: string) => {
+      insert: (values: Record<string, unknown>) => {
+        select: (cols: string) => { single: () => Promise<{ data: { id: string } | null; error: { message: string } | null }> };
+      };
+    };
+  })
+    .from("cleanup_tasks")
+    .insert({
+      report_id: reportId,
+      worker_id: workerId,
+      assigned_by: userData.user.id,
+      priority,
+    })
+    .select("id")
+    .single();
+
+  if (error || !data) {
+    throw new AppError(error?.message ?? "Failed to assign worker", "UNKNOWN_ERROR", undefined, error);
+  }
+
+  return data;
+}

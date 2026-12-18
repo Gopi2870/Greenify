@@ -38,4 +38,5 @@
 | 034 | Implement approve and reject operations | `feature/greenify-pr-034-approve-reject` | `6b5cbee` | https://github.com/Gopi2870/Greenify/pull/34 | Created | Merged |
 | 035 | Add rejection reasons and verification notes | `feature/greenify-pr-035-verification-notes` | `665c916` | https://github.com/Gopi2870/Greenify/pull/35 | Created | Merged |
 | 036 | Implement geographic report validation | `feature/greenify-pr-036-geo-validation` | `954ecae` | https://github.com/Gopi2870/Greenify/pull/36 | Created | Merged |
-| 037 | Add priority and severity classification | `feature/greenify-pr-037-priority-classification` | Pending | Pending | In Progress | Pending |
+| 037 | Add priority and severity classification | `feature/greenify-pr-037-priority-classification` | `d8c3909` | https://github.com/Gopi2870/Greenify/pull/37 | Created | Merged |
+| 038 | Implement mediator-to-worker task assignment | `feature/greenify-pr-038-worker-assignment` | Pending | Pending | In Progress | Pending |
