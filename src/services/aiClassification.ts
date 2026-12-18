@@ -19,3 +19,14 @@ export async function classifyWasteImage(imageUrl: string): Promise<Classificati
 
   return data ?? null;
 }
+
+export function resolveCategoryWithVerification(
+  aiSuggestion: ClassificationSuggestion | null,
+  humanSelectedCategory: WasteCategory,
+  confidenceThreshold = 0.75
+): { category: WasteCategory; source: "human" | "ai_verified" } {
+  if (aiSuggestion && aiSuggestion.confidence >= confidenceThreshold && aiSuggestion.category === humanSelectedCategory) {
+    return { category: humanSelectedCategory, source: "ai_verified" };
+  }
+  return { category: humanSelectedCategory, source: "human" };
+}
