@@ -52,3 +52,13 @@ export function buildReportStatusNotification(reportTitle: string, status: Repor
     body: `Your waste report status is now: ${status.replace("_", " ")}.`,
   };
 }
+
+export function buildWorkerAssignmentNotification(taskId: string, priority: string): {
+  title: string;
+  body: string;
+} {
+  return {
+    title: "New cleanup task assigned",
+    body: `Task ${taskId.slice(0, 8)} has been assigned to you with ${priority} priority.`,
+  };
+}

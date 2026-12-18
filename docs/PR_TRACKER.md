@@ -83,4 +83,5 @@
 | 079 | Build citizen leaderboard and eco-impact scoring | `feature/greenify-pr-079-eco-leaderboard` | `0a3cf30` | https://github.com/Gopi2870/Greenify/pull/79 | Created | Merged |
 | 080 | Implement digital eco-certificate generation | `feature/greenify-pr-080-eco-certificate` | `0ff008d` | https://github.com/Gopi2870/Greenify/pull/80 | Created | Merged |
 | 081 | Implement centralized in-app notifications | `feature/greenify-pr-081-notifications` | `5a203a8` | https://github.com/Gopi2870/Greenify/pull/81 | Created | Merged |
-| 082 | Add report status notifications | `feature/greenify-pr-082-report-notifications` | Pending | Pending | In Progress | Pending |
+| 082 | Add report status notifications | `feature/greenify-pr-082-report-notifications` | `6387f93` | https://github.com/Gopi2870/Greenify/pull/82 | Created | Merged |
+| 083 | Add worker task assignment notifications | `feature/greenify-pr-083-worker-notifications` | Pending | Pending | In Progress | Pending |
