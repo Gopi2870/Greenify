@@ -94,4 +94,5 @@
 | 090 | Implement automated municipal operational summaries | `feature/greenify-pr-090-operational-summary` | `5c83895` | https://github.com/Gopi2870/Greenify/pull/90 | Created | Merged |
 | 091 | Perform application-wide security audit and remediation | `feature/greenify-pr-091-security-audit` | `f424100` | https://github.com/Gopi2870/Greenify/pull/91 | Created | Merged |
 | 092 | Optimize frontend bundle size and loading performance | `feature/greenify-pr-092-bundle-optimization` | `3ceca82` | https://github.com/Gopi2870/Greenify/pull/92 | Created | Merged |
-| 093 | Improve database query performance and indexing | `feature/greenify-pr-093-db-indexes` | Pending | Pending | In Progress | Pending |
+| 093 | Improve database query performance and indexing | `feature/greenify-pr-093-db-indexes` | `9f83c8d` | https://github.com/Gopi2870/Greenify/pull/93 | Created | Merged |
+| 094 | Add comprehensive integration tests | `feature/greenify-pr-094-integration-tests` | Pending | Pending | In Progress | Pending |
