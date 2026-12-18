@@ -107,3 +107,28 @@ export const WORKER_TASK_PROGRESS: Record<CleanupTaskStatus, number> = {
 export function startTask(taskId: string): Promise<CleanupTaskRecord> {
   return updateTaskStatus(taskId, "in_progress");
 }
+
+export async function submitBeforePhoto(taskId: string, photoUrl: string): Promise<CleanupTaskRecord> {
+  const { data, error } = await (supabase as unknown as {
+    from: (table: string) => {
+      update: (values: Record<string, unknown>) => {
+        eq: (col: string, val: string) => {
+          select: () => {
+            single: () => Promise<{ data: CleanupTaskRecord | null; error: { message: string } | null }>;
+          };
+        };
+      };
+    };
+  })
+    .from("cleanup_tasks")
+    .update({ before_photo_url: photoUrl })
+    .eq("id", taskId)
+    .select()
+    .single();
+
+  if (error || !data) {
+    throw new AppError(error?.message ?? "Failed to save before-cleanup photo", "UNKNOWN_ERROR", undefined, error);
+  }
+
+  return data;
+}
