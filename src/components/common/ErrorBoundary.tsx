@@ -1,6 +1,7 @@
 import React from "react";
 import { AlertTriangle, RefreshCw } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { logger } from "@/lib/logger";
 
 interface ErrorBoundaryProps {
   children: React.ReactNode;
@@ -23,7 +24,10 @@ export class ErrorBoundary extends React.Component<ErrorBoundaryProps, ErrorBoun
   }
 
   componentDidCatch(error: Error, errorInfo: React.ErrorInfo): void {
-    console.error("Application ErrorBoundary caught an error:", error, errorInfo);
+    logger.error("Application ErrorBoundary caught an error", {
+      message: error.message,
+      componentStack: errorInfo.componentStack,
+    });
   }
 
   private handleReset = (): void => {
