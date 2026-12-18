@@ -11,4 +11,5 @@
 | 007 | Introduce consistent application logging | `feature/greenify-pr-007-logging` | `7feb88a` | https://github.com/Gopi2870/Greenify/pull/7 | Created | Merged |
 | 008 | Improve route organization and protected layouts | `feature/greenify-pr-008-route-organization` | `edbdf10` | https://github.com/Gopi2870/Greenify/pull/8 | Created | Merged |
 | 009 | Establish shared validation schemas | `feature/greenify-pr-009-validation-schemas` | `d8bd602` | https://github.com/Gopi2870/Greenify/pull/9 | Created | Merged |
-| 010 | Add foundational unit testing and CI workflows | `feature/greenify-pr-010-testing-ci` | Pending | Pending | In Progress | Pending |
+| 010 | Add foundational unit testing and CI workflows | `feature/greenify-pr-010-testing-ci` | `b94062c` | https://github.com/Gopi2870/Greenify/pull/10 | Created | Merged |
+| 011 | Improve Supabase authentication integration | `feature/greenify-pr-011-supabase-auth` | Pending | Pending | In Progress | Pending |
