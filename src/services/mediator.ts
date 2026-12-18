@@ -26,3 +26,25 @@ export async function getIncomingReportQueue(): Promise<WasteReportRecord[]> {
 
   return data ?? [];
 }
+
+export async function getReportById(reportId: string): Promise<WasteReportRecord> {
+  const { data, error } = await (supabase as unknown as {
+    from: (table: string) => {
+      select: (cols: string) => {
+        eq: (col: string, val: string) => {
+          single: () => Promise<{ data: WasteReportRecord | null; error: { message: string } | null }>;
+        };
+      };
+    };
+  })
+    .from("waste_reports")
+    .select("*")
+    .eq("id", reportId)
+    .single();
+
+  if (error || !data) {
+    throw new AppError(error?.message ?? "Report not found", "NOT_FOUND", 404, error);
+  }
+
+  return data;
+}
