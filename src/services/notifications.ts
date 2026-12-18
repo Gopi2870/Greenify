@@ -1,0 +1,42 @@
+import { supabase } from "@/integrations/supabase/client";
+import { AppError } from "@/lib/errors";
+
+export interface NotificationRecord {
+  id: string;
+  user_id: string;
+  title: string;
+  body: string;
+  category: string;
+  is_read: boolean;
+  created_at: string;
+}
+
+export async function getMyNotifications(): Promise<NotificationRecord[]> {
+  const { data: userData, error: userError } = await supabase.auth.getUser();
+  if (userError || !userData.user) {
+    throw new AppError("Authentication required", "AUTH_ERROR", 401, userError);
+  }
+
+  const { data, error } = await (supabase as unknown as {
+    from: (table: string) => {
+      select: (cols: string) => {
+        eq: (col: string, val: string) => {
+          order: (col: string, opts: { ascending: boolean }) => Promise<{
+            data: NotificationRecord[] | null;
+            error: { message: string } | null;
+          }>;
+        };
+      };
+    };
+  })
+    .from("notifications")
+    .select("*")
+    .eq("user_id", userData.user.id)
+    .order("created_at", { ascending: false });
+
+  if (error) {
+    throw new AppError(error.message, "UNKNOWN_ERROR", undefined, error);
+  }
+
+  return data ?? [];
+}
