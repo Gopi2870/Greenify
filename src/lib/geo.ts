@@ -62,3 +62,12 @@ export function isWithinServiceBounds(
     longitude <= bounds.maxLon
   );
 }
+
+export function buildNavigationUrl(latitude: number, longitude: number): string {
+  return `https://www.google.com/maps/dir/?api=1&destination=${latitude},${longitude}`;
+}
+
+export function estimateTravelMinutes(distanceMeters: number, speedKmh = 25): number {
+  if (distanceMeters <= 0 || speedKmh <= 0) return 0;
+  return Math.max(1, Math.round((distanceMeters / 1000 / speedKmh) * 60));
+}
