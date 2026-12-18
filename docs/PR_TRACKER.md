@@ -30,4 +30,5 @@
 | 026 | Build citizen report history | `feature/greenify-pr-026-report-history` | `9dc7a9b` | https://github.com/Gopi2870/Greenify/pull/26 | Created | Merged |
 | 027 | Add duplicate report detection | `feature/greenify-pr-027-duplicate-detection` | `8ef0fd9` | https://github.com/Gopi2870/Greenify/pull/27 | Created | Merged |
 | 028 | Implement report editing and cancellation rules | `feature/greenify-pr-028-report-edit-cancel` | `af24cf3` | https://github.com/Gopi2870/Greenify/pull/28 | Created | Merged |
-| 029 | Add report filtering, sorting, and pagination | `feature/greenify-pr-029-report-query` | Pending | Pending | In Progress | Pending |
+| 029 | Add report filtering, sorting, and pagination | `feature/greenify-pr-029-report-query` | `4204292` | https://github.com/Gopi2870/Greenify/pull/29 | Created | Merged |
+| 030 | Build citizen feedback and complaint submission | `feature/greenify-pr-030-feedback-complaints` | Pending | Pending | In Progress | Pending |
