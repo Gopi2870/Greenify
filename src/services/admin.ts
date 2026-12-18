@@ -143,3 +143,25 @@ export async function getAllCleanupTasks(): Promise<CleanupTaskRecord[]> {
 
   return data ?? [];
 }
+
+import type { ReportPriority } from "@/lib/priority";
+
+export async function escalateReportPriority(
+  reportId: string,
+  priority: ReportPriority
+): Promise<void> {
+  const { error } = await (supabase as unknown as {
+    from: (table: string) => {
+      update: (values: Record<string, unknown>) => {
+        eq: (col: string, val: string) => Promise<{ error: { message: string } | null }>;
+      };
+    };
+  })
+    .from("waste_reports")
+    .update({ priority, updated_at: new Date().toISOString() })
+    .eq("id", reportId);
+
+  if (error) {
+    throw new AppError(error.message, "UNKNOWN_ERROR", undefined, error);
+  }
+}
