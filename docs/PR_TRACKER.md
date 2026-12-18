@@ -66,4 +66,5 @@
 | 062 | Build the live waste hotspot map | `feature/greenify-pr-062-hotspot-geojson` | `65f98f9` | https://github.com/Gopi2870/Greenify/pull/62 | Created | Merged |
 | 063 | Implement geographic report clustering | `feature/greenify-pr-063-geo-clustering` | `8981424` | https://github.com/Gopi2870/Greenify/pull/63 | Created | Merged |
 | 064 | Build region-based pollution visualization | `feature/greenify-pr-064-region-pollution` | `0d96e94` | https://github.com/Gopi2870/Greenify/pull/64 | Created | Merged |
-| 065 | Implement location-based task filtering | `feature/greenify-pr-065-location-filtering` | Pending | Pending | In Progress | Pending |
+| 065 | Implement location-based task filtering | `feature/greenify-pr-065-location-filtering` | `2ff8471` | https://github.com/Gopi2870/Greenify/pull/65 | Created | Merged |
+| 066 | Improve worker navigation and route presentation | `feature/greenify-pr-066-route-presentation` | Pending | Pending | In Progress | Pending |

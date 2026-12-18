@@ -130,3 +130,17 @@ export function filterByProximity<T extends Pick<GeoReportCandidate, "latitude" 
     return haversineDistanceMeters(latitude, longitude, item.latitude, item.longitude) <= radiusMeters;
   });
 }
+
+export function sortStopsByNearest<T extends Pick<GeoReportCandidate, "latitude" | "longitude">>(
+  originLat: number,
+  originLon: number,
+  stops: T[]
+): T[] {
+  return [...stops]
+    .filter((s) => s.latitude !== null && s.longitude !== null)
+    .sort((a, b) => {
+      const dA = haversineDistanceMeters(originLat, originLon, a.latitude!, a.longitude!);
+      const dB = haversineDistanceMeters(originLat, originLon, b.latitude!, b.longitude!);
+      return dA - dB;
+    });
+}
