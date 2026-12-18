@@ -80,4 +80,5 @@
 | 076 | Build reward redemption workflows | `feature/greenify-pr-076-reward-redemption` | `f1fd017` | https://github.com/Gopi2870/Greenify/pull/76 | Created | Merged |
 | 077 | Implement subscription plan management | `feature/greenify-pr-077-subscriptions` | `3f02f4a` | https://github.com/Gopi2870/Greenify/pull/77 | Created | Merged |
 | 078 | Add subscription benefit enforcement | `feature/greenify-pr-078-subscription-benefits` | `d4032eb` | https://github.com/Gopi2870/Greenify/pull/78 | Created | Merged |
-| 079 | Build citizen leaderboard and eco-impact scoring | `feature/greenify-pr-079-eco-leaderboard` | Pending | Pending | In Progress | Pending |
+| 079 | Build citizen leaderboard and eco-impact scoring | `feature/greenify-pr-079-eco-leaderboard` | `0a3cf30` | https://github.com/Gopi2870/Greenify/pull/79 | Created | Merged |
+| 080 | Implement digital eco-certificate generation | `feature/greenify-pr-080-eco-certificate` | Pending | Pending | In Progress | Pending |
