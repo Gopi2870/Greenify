@@ -153,3 +153,21 @@ export function findNearestReport<T extends Pick<GeoReportCandidate, "latitude" 
   const sorted = sortStopsByNearest(latitude, longitude, reports);
   return sorted[0] ?? null;
 }
+
+export function computeCleanupCoverage(
+  reports: Pick<GeoReportCandidate, "latitude" | "longitude" | "status">[],
+  regions: RegionZone[]
+): { regionId: string; regionName: string; total: number; cleaned: number; coveragePercent: number }[] {
+  return regions.map((region) => {
+    const inRegion = reports.filter((r) => isWithinServiceBounds(r.latitude, r.longitude, region));
+    const total = inRegion.length;
+    const cleaned = inRegion.filter((r) => r.status === "cleaned" || r.status === "verified").length;
+    return {
+      regionId: region.id,
+      regionName: region.name,
+      total,
+      cleaned,
+      coveragePercent: total === 0 ? 100 : Math.round((cleaned / total) * 100),
+    };
+  });
+}
