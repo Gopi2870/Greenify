@@ -54,3 +54,44 @@ export async function getAssignedTasks(): Promise<CleanupTaskRecord[]> {
 
   return data ?? [];
 }
+
+export async function updateTaskStatus(
+  taskId: string,
+  status: CleanupTaskStatus,
+  notes?: string
+): Promise<CleanupTaskRecord> {
+  const { data, error } = await (supabase as unknown as {
+    from: (table: string) => {
+      update: (values: Record<string, unknown>) => {
+        eq: (col: string, val: string) => {
+          select: () => {
+            single: () => Promise<{ data: CleanupTaskRecord | null; error: { message: string } | null }>;
+          };
+        };
+      };
+    };
+  })
+    .from("cleanup_tasks")
+    .update({
+      status,
+      ...(notes !== undefined ? { notes } : {}),
+      ...(status === "completed" ? { completed_at: new Date().toISOString() } : {}),
+    })
+    .eq("id", taskId)
+    .select()
+    .single();
+
+  if (error || !data) {
+    throw new AppError(error?.message ?? "Failed to update task status", "UNKNOWN_ERROR", undefined, error);
+  }
+
+  return data;
+}
+
+export function acceptTask(taskId: string): Promise<CleanupTaskRecord> {
+  return updateTaskStatus(taskId, "accepted");
+}
+
+export function reportMissedTask(taskId: string, reason: string): Promise<CleanupTaskRecord> {
+  return updateTaskStatus(taskId, "missed", reason);
+}
