@@ -62,4 +62,5 @@
 | 058 | Implement system-wide analytics | `feature/greenify-pr-058-system-analytics` | `ea64486` | https://github.com/Gopi2870/Greenify/pull/58 | Created | Merged |
 | 059 | Add CSV and PDF report exports | `feature/greenify-pr-059-csv-exports` | `a401efd` | https://github.com/Gopi2870/Greenify/pull/59 | Created | Merged |
 | 060 | Implement administrative audit logs | `feature/greenify-pr-060-audit-logs` | `898176b` | https://github.com/Gopi2870/Greenify/pull/60 | Created | Merged |
-| 061 | Improve Mapbox integration and configuration | `feature/greenify-pr-061-mapbox-config` | Pending | Pending | In Progress | Pending |
+| 061 | Improve Mapbox integration and configuration | `feature/greenify-pr-061-mapbox-config` | `1c3f8c1` | https://github.com/Gopi2870/Greenify/pull/61 | Created | Merged |
+| 062 | Build the live waste hotspot map | `feature/greenify-pr-062-hotspot-geojson` | Pending | Pending | In Progress | Pending |
