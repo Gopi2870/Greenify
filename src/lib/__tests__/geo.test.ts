@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { findPotentialDuplicates, haversineDistanceMeters, isWithinServiceBounds } from "../geo";
+import { findPotentialDuplicates, haversineDistanceMeters, isGpsAccuracyAcceptable, isWithinServiceBounds } from "../geo";
 
 describe("geo duplicate detection", () => {
   it("computes haversine distance accurately", () => {
@@ -26,5 +26,11 @@ describe("geo duplicate detection", () => {
     expect(isWithinServiceBounds(22.3072, 73.1812, bounds)).toBe(true);
     expect(isWithinServiceBounds(23.0, 73.1812, bounds)).toBe(false);
     expect(isWithinServiceBounds(null, 73.1812, bounds)).toBe(false);
+  });
+
+  it("validates GPS accuracy threshold", () => {
+    expect(isGpsAccuracyAcceptable(25, 100)).toBe(true);
+    expect(isGpsAccuracyAcceptable(150, 100)).toBe(false);
+    expect(isGpsAccuracyAcceptable(null, 100)).toBe(false);
   });
 });
