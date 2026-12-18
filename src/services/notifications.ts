@@ -40,3 +40,15 @@ export async function getMyNotifications(): Promise<NotificationRecord[]> {
 
   return data ?? [];
 }
+
+import type { ReportStatus } from "@/services/reports";
+
+export function buildReportStatusNotification(reportTitle: string, status: ReportStatus): {
+  title: string;
+  body: string;
+} {
+  return {
+    title: `Report "${reportTitle}" updated`,
+    body: `Your waste report status is now: ${status.replace("_", " ")}.`,
+  };
+}
