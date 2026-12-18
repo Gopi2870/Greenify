@@ -70,3 +70,33 @@ export async function submitWasteReport(
 
   return data;
 }
+
+export async function getMyReports(): Promise<WasteReportRecord[]> {
+  const { data: userData, error: userError } = await supabase.auth.getUser();
+  if (userError || !userData.user) {
+    throw new AppError("You must be signed in to view your reports", "AUTH_ERROR", 401, userError);
+  }
+
+  const { data, error } = await (supabase as unknown as {
+    from: (table: string) => {
+      select: (cols: string) => {
+        eq: (col: string, val: string) => {
+          order: (col: string, opts: { ascending: boolean }) => Promise<{
+            data: WasteReportRecord[] | null;
+            error: { message: string } | null;
+          }>;
+        };
+      };
+    };
+  })
+    .from("waste_reports")
+    .select("*")
+    .eq("reporter_id", userData.user.id)
+    .order("created_at", { ascending: false });
+
+  if (error) {
+    throw new AppError(error.message, "UNKNOWN_ERROR", undefined, error);
+  }
+
+  return data ?? [];
+}
