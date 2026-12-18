@@ -157,3 +157,20 @@ export async function submitAfterPhoto(taskId: string, photoUrl: string): Promis
 
   return data;
 }
+
+export function canCompleteTask(task: Pick<CleanupTaskRecord, "before_photo_url" | "after_photo_url">): boolean {
+  return Boolean(task.before_photo_url && task.after_photo_url);
+}
+
+export async function completeTask(
+  task: Pick<CleanupTaskRecord, "id" | "before_photo_url" | "after_photo_url">,
+  notes?: string
+): Promise<CleanupTaskRecord> {
+  if (!canCompleteTask(task)) {
+    throw new AppError(
+      "Both before-cleanup and after-cleanup photos are required to complete a task.",
+      "VALIDATION_ERROR"
+    );
+  }
+  return updateTaskStatus(task.id, "completed", notes);
+}
