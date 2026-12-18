@@ -61,4 +61,5 @@
 | 057 | Build report management and escalation controls | `feature/greenify-pr-057-report-escalation` | `24b6a27` | https://github.com/Gopi2870/Greenify/pull/57 | Created | Merged |
 | 058 | Implement system-wide analytics | `feature/greenify-pr-058-system-analytics` | `ea64486` | https://github.com/Gopi2870/Greenify/pull/58 | Created | Merged |
 | 059 | Add CSV and PDF report exports | `feature/greenify-pr-059-csv-exports` | `a401efd` | https://github.com/Gopi2870/Greenify/pull/59 | Created | Merged |
-| 060 | Implement administrative audit logs | `feature/greenify-pr-060-audit-logs` | Pending | Pending | In Progress | Pending |
+| 060 | Implement administrative audit logs | `feature/greenify-pr-060-audit-logs` | `898176b` | https://github.com/Gopi2870/Greenify/pull/60 | Created | Merged |
+| 061 | Improve Mapbox integration and configuration | `feature/greenify-pr-061-mapbox-config` | Pending | Pending | In Progress | Pending |
