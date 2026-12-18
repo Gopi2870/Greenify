@@ -33,3 +33,11 @@ const ALLOWED_TRANSITIONS: Record<ReportStatus, ReportStatus[]> = {
 export function canTransitionReportStatus(from: ReportStatus, to: ReportStatus): boolean {
   return ALLOWED_TRANSITIONS[from].includes(to);
 }
+
+export function canEditReport(status: ReportStatus): boolean {
+  return status === "submitted";
+}
+
+export function canCancelReport(status: ReportStatus): boolean {
+  return status === "submitted" || status === "under_review";
+}
