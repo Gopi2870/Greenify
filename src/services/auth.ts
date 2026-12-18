@@ -1,7 +1,7 @@
 import type { AuthChangeEvent, Session, User } from "@supabase/supabase-js";
 import { supabase } from "@/integrations/supabase/client";
 import { AppError } from "@/lib/errors";
-import { signupSchema, loginSchema, emailSchema, type SignupInput, type LoginInput } from "@/lib/validations";
+import { signupSchema, loginSchema, emailSchema, passwordSchema, type SignupInput, type LoginInput } from "@/lib/validations";
 
 export type UserRole = "citizen" | "mediator" | "worker" | "admin";
 
@@ -45,6 +45,36 @@ export async function signInWithEmail(input: LoginInput) {
     throw new AppError(error.message, "AUTH_ERROR", undefined, error);
   }
   return data;
+}
+
+export async function requestPasswordReset(email: string, redirectTo?: string): Promise<void> {
+  const parsed = emailSchema.safeParse(email);
+  if (!parsed.success) {
+    throw new AppError(parsed.error.issues[0]?.message ?? "Invalid email address", "VALIDATION_ERROR");
+  }
+
+  const { error } = await supabase.auth.resetPasswordForEmail(parsed.data, {
+    redirectTo: redirectTo ?? `${window.location.origin}/login`,
+  });
+
+  if (error) {
+    throw new AppError(error.message, "AUTH_ERROR", undefined, error);
+  }
+}
+
+export async function updatePassword(newPassword: string): Promise<void> {
+  const parsed = passwordSchema.safeParse(newPassword);
+  if (!parsed.success) {
+    throw new AppError(parsed.error.issues[0]?.message ?? "Invalid password", "VALIDATION_ERROR");
+  }
+
+  const { error } = await supabase.auth.updateUser({
+    password: parsed.data,
+  });
+
+  if (error) {
+    throw new AppError(error.message, "AUTH_ERROR", undefined, error);
+  }
 }
 
 export async function signOut(): Promise<void> {
