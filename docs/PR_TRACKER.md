@@ -81,4 +81,5 @@
 | 077 | Implement subscription plan management | `feature/greenify-pr-077-subscriptions` | `3f02f4a` | https://github.com/Gopi2870/Greenify/pull/77 | Created | Merged |
 | 078 | Add subscription benefit enforcement | `feature/greenify-pr-078-subscription-benefits` | `d4032eb` | https://github.com/Gopi2870/Greenify/pull/78 | Created | Merged |
 | 079 | Build citizen leaderboard and eco-impact scoring | `feature/greenify-pr-079-eco-leaderboard` | `0a3cf30` | https://github.com/Gopi2870/Greenify/pull/79 | Created | Merged |
-| 080 | Implement digital eco-certificate generation | `feature/greenify-pr-080-eco-certificate` | Pending | Pending | In Progress | Pending |
+| 080 | Implement digital eco-certificate generation | `feature/greenify-pr-080-eco-certificate` | `0ff008d` | https://github.com/Gopi2870/Greenify/pull/80 | Created | Merged |
+| 081 | Implement centralized in-app notifications | `feature/greenify-pr-081-notifications` | Pending | Pending | In Progress | Pending |
