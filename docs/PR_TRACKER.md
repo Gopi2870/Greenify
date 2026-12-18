@@ -35,4 +35,5 @@
 | 031 | Build the mediator verification dashboard | `feature/greenify-pr-031-mediator-queue` | `769b913` | https://github.com/Gopi2870/Greenify/pull/31 | Created | Merged |
 | 032 | Implement real-time incoming report updates | `feature/greenify-pr-032-realtime-reports` | `be07dbc` | https://github.com/Gopi2870/Greenify/pull/32 | Created | Merged |
 | 033 | Build detailed report inspection | `feature/greenify-pr-033-report-inspection` | `8bbecd9` | https://github.com/Gopi2870/Greenify/pull/33 | Created | Merged |
-| 034 | Implement approve and reject operations | `feature/greenify-pr-034-approve-reject` | Pending | Pending | In Progress | Pending |
+| 034 | Implement approve and reject operations | `feature/greenify-pr-034-approve-reject` | `6b5cbee` | https://github.com/Gopi2870/Greenify/pull/34 | Created | Merged |
+| 035 | Add rejection reasons and verification notes | `feature/greenify-pr-035-verification-notes` | Pending | Pending | In Progress | Pending |
