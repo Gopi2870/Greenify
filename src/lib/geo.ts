@@ -118,3 +118,15 @@ export function computeRegionPollutionCounts(
     count: reports.filter((r) => isWithinServiceBounds(r.latitude, r.longitude, region)).length,
   }));
 }
+
+export function filterByProximity<T extends Pick<GeoReportCandidate, "latitude" | "longitude">>(
+  items: T[],
+  latitude: number,
+  longitude: number,
+  radiusMeters = 5000
+): T[] {
+  return items.filter((item) => {
+    if (item.latitude === null || item.longitude === null) return false;
+    return haversineDistanceMeters(latitude, longitude, item.latitude, item.longitude) <= radiusMeters;
+  });
+}
