@@ -26,3 +26,21 @@ export function computeResolutionRate(
   ).length;
   return Math.round((resolved / reports.length) * 100);
 }
+
+export interface DailyTrendPoint {
+  date: string;
+  count: number;
+}
+
+export function computeHotspotTrends(
+  reports: Pick<WasteReportRecord, "created_at">[]
+): DailyTrendPoint[] {
+  const byDate = new Map<string, number>();
+  for (const r of reports) {
+    const day = r.created_at.slice(0, 10);
+    byDate.set(day, (byDate.get(day) ?? 0) + 1);
+  }
+  return Array.from(byDate.entries())
+    .map(([date, count]) => ({ date, count }))
+    .sort((a, b) => a.date.localeCompare(b.date));
+}

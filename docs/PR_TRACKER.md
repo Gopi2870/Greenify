@@ -89,4 +89,5 @@
 | 085 | Build email notification integration with configurable providers | `feature/greenify-pr-085-email-provider` | `29bbdce` | https://github.com/Gopi2870/Greenify/pull/85 | Created | Merged |
 | 086 | Implement automated stale-task reminders | `feature/greenify-pr-086-stale-tasks` | `eed51fa` | https://github.com/Gopi2870/Greenify/pull/86 | Created | Merged |
 | 087 | Build waste-image classification service with an optional AI provider | `feature/greenify-pr-087-ai-classification` | `354caff` | https://github.com/Gopi2870/Greenify/pull/87 | Created | Merged |
-| 088 | Implement AI-assisted report categorization with human verification | `feature/greenify-pr-088-ai-verification` | Pending | Pending | In Progress | Pending |
+| 088 | Implement AI-assisted report categorization with human verification | `feature/greenify-pr-088-ai-verification` | `98408f0` | https://github.com/Gopi2870/Greenify/pull/88 | Created | Merged |
+| 089 | Add pollution hotspot trend analysis | `feature/greenify-pr-089-hotspot-trends` | Pending | Pending | In Progress | Pending |
