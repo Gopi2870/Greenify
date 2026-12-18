@@ -21,6 +21,16 @@ export async function getCurrentUser(): Promise<User | null> {
   return data.user;
 }
 
+export async function refreshSession(): Promise<Session | null> {
+  const { data, error } = await supabase.auth.refreshSession();
+  if (error) {
+    throw new AppError(error.message, "AUTH_ERROR", undefined, error);
+  }
+  return data.session;
+}
+
+export { isSessionExpired } from "@/lib/session";
+
 export function subscribeToAuthChanges(
   callback: (event: AuthChangeEvent, session: Session | null) => void
 ): () => void {
