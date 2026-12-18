@@ -92,4 +92,5 @@
 | 088 | Implement AI-assisted report categorization with human verification | `feature/greenify-pr-088-ai-verification` | `98408f0` | https://github.com/Gopi2870/Greenify/pull/88 | Created | Merged |
 | 089 | Add pollution hotspot trend analysis | `feature/greenify-pr-089-hotspot-trends` | `6532e90` | https://github.com/Gopi2870/Greenify/pull/89 | Created | Merged |
 | 090 | Implement automated municipal operational summaries | `feature/greenify-pr-090-operational-summary` | `5c83895` | https://github.com/Gopi2870/Greenify/pull/90 | Created | Merged |
-| 091 | Perform application-wide security audit and remediation | `feature/greenify-pr-091-security-audit` | Pending | Pending | In Progress | Pending |
+| 091 | Perform application-wide security audit and remediation | `feature/greenify-pr-091-security-audit` | `f424100` | https://github.com/Gopi2870/Greenify/pull/91 | Created | Merged |
+| 092 | Optimize frontend bundle size and loading performance | `feature/greenify-pr-092-bundle-optimization` | Pending | Pending | In Progress | Pending |
