@@ -45,4 +45,5 @@
 | 041 | Build the municipal worker dashboard | `feature/greenify-pr-041-worker-dashboard` | `5832325` | https://github.com/Gopi2870/Greenify/pull/41 | Created | Merged |
 | 042 | Implement worker task assignment retrieval | `feature/greenify-pr-042-worker-tasks` | `4a755a2` | https://github.com/Gopi2870/Greenify/pull/42 | Created | Merged |
 | 043 | Implement task acceptance and rejection workflows | `feature/greenify-pr-043-task-accept-reject` | `3a2ee9f` | https://github.com/Gopi2870/Greenify/pull/43 | Created | Merged |
-| 044 | Build task progress tracking | `feature/greenify-pr-044-task-progress` | Pending | Pending | In Progress | Pending |
+| 044 | Build task progress tracking | `feature/greenify-pr-044-task-progress` | `feae5be` | https://github.com/Gopi2870/Greenify/pull/44 | Created | Merged |
+| 045 | Implement Mapbox cleanup navigation | `feature/greenify-pr-045-mapbox-navigation` | Pending | Pending | In Progress | Pending |
