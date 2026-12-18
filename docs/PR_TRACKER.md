@@ -73,4 +73,5 @@
 | 069 | Build cleanup coverage analytics | `feature/greenify-pr-069-coverage-analytics` | `a766ec8` | https://github.com/Gopi2870/Greenify/pull/69 | Created | Merged |
 | 070 | Add location accuracy validation and GPS failure handling | `feature/greenify-pr-070-gps-accuracy` | `e21e4fb` | https://github.com/Gopi2870/Greenify/pull/70 | Created | Merged |
 | 071 | Implement a secure citizen reward ledger | `feature/greenify-pr-071-reward-ledger` | `1f9c974` | https://github.com/Gopi2870/Greenify/pull/71 | Created | Merged |
-| 072 | Build wallet balance and transaction history | `feature/greenify-pr-072-wallet-history` | Pending | Pending | In Progress | Pending |
+| 072 | Build wallet balance and transaction history | `feature/greenify-pr-072-wallet-history` | `35ac629` | https://github.com/Gopi2870/Greenify/pull/72 | Created | Merged |
+| 073 | Implement reward eligibility rules | `feature/greenify-pr-073-reward-rules` | Pending | Pending | In Progress | Pending |
