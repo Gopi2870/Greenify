@@ -87,4 +87,5 @@
 | 083 | Add worker task assignment notifications | `feature/greenify-pr-083-worker-notifications` | `2fd1b2f` | https://github.com/Gopi2870/Greenify/pull/83 | Created | Merged |
 | 084 | Implement notification preferences | `feature/greenify-pr-084-notification-prefs` | `7ab3a1a` | https://github.com/Gopi2870/Greenify/pull/84 | Created | Merged |
 | 085 | Build email notification integration with configurable providers | `feature/greenify-pr-085-email-provider` | `29bbdce` | https://github.com/Gopi2870/Greenify/pull/85 | Created | Merged |
-| 086 | Implement automated stale-task reminders | `feature/greenify-pr-086-stale-tasks` | Pending | Pending | In Progress | Pending |
+| 086 | Implement automated stale-task reminders | `feature/greenify-pr-086-stale-tasks` | `eed51fa` | https://github.com/Gopi2870/Greenify/pull/86 | Created | Merged |
+| 087 | Build waste-image classification service with an optional AI provider | `feature/greenify-pr-087-ai-classification` | Pending | Pending | In Progress | Pending |
