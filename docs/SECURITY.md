@@ -10,3 +10,8 @@
 - Strict separation between public/anon keys and privileged operations.
 - Permission-controlled worker GPS tracking.
 - Idempotent reward ledger transactions.
+
+## 3. PR 091 Security Audit & Remediation
+- Verified no `service_role` keys or private API secrets are referenced in `src/`.
+- Confirmed all database tables (`user_roles`, `account_status`, `waste_reports`, `citizen_feedback`, `report_verifications`, `cleanup_tasks`, `worker_locations`, `regions`, `audit_logs`, `reward_transactions`, `subscriptions`, `notifications`) have Row Level Security (RLS) enabled.
+- Confirmed reward issuance uses server-side RPC (`issue_report_reward`) with `idempotency_key` uniqueness.
