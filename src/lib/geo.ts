@@ -171,3 +171,10 @@ export function computeCleanupCoverage(
     };
   });
 }
+
+export function isGpsAccuracyAcceptable(accuracyMeters: number | null | undefined, maxMeters = 100): boolean {
+  if (typeof accuracyMeters !== "number" || Number.isNaN(accuracyMeters) || accuracyMeters <= 0) {
+    return false;
+  }
+  return accuracyMeters <= maxMeters;
+}

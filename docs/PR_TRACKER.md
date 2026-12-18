@@ -70,4 +70,5 @@
 | 066 | Improve worker navigation and route presentation | `feature/greenify-pr-066-route-presentation` | `3158c98` | https://github.com/Gopi2870/Greenify/pull/66 | Created | Merged |
 | 067 | Add map-based report selection | `feature/greenify-pr-067-map-selection` | `10e55a5` | https://github.com/Gopi2870/Greenify/pull/67 | Created | Merged |
 | 068 | Implement geographic boundaries and service zones | `feature/greenify-pr-068-service-zones` | `589581c` | https://github.com/Gopi2870/Greenify/pull/68 | Created | Merged |
-| 069 | Build cleanup coverage analytics | `feature/greenify-pr-069-coverage-analytics` | Pending | Pending | In Progress | Pending |
+| 069 | Build cleanup coverage analytics | `feature/greenify-pr-069-coverage-analytics` | `a766ec8` | https://github.com/Gopi2870/Greenify/pull/69 | Created | Merged |
+| 070 | Add location accuracy validation and GPS failure handling | `feature/greenify-pr-070-gps-accuracy` | Pending | Pending | In Progress | Pending |
