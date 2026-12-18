@@ -41,4 +41,5 @@
 | 037 | Add priority and severity classification | `feature/greenify-pr-037-priority-classification` | `d8c3909` | https://github.com/Gopi2870/Greenify/pull/37 | Created | Merged |
 | 038 | Implement mediator-to-worker task assignment | `feature/greenify-pr-038-worker-assignment` | `61206f4` | https://github.com/Gopi2870/Greenify/pull/38 | Created | Merged |
 | 039 | Build verification activity history | `feature/greenify-pr-039-verification-history` | `2d97e9e` | https://github.com/Gopi2870/Greenify/pull/39 | Created | Merged |
-| 040 | Implement mediator performance analytics | `feature/greenify-pr-040-mediator-analytics` | Pending | Pending | In Progress | Pending |
+| 040 | Implement mediator performance analytics | `feature/greenify-pr-040-mediator-analytics` | `967ab8f` | https://github.com/Gopi2870/Greenify/pull/40 | Created | Merged |
+| 041 | Build the municipal worker dashboard | `feature/greenify-pr-041-worker-dashboard` | Pending | Pending | In Progress | Pending |
