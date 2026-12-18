@@ -62,3 +62,17 @@ export function buildWorkerAssignmentNotification(taskId: string, priority: stri
     body: `Task ${taskId.slice(0, 8)} has been assigned to you with ${priority} priority.`,
   };
 }
+
+export interface NotificationPreferences {
+  inApp: boolean;
+  email: boolean;
+  reportUpdates: boolean;
+  rewardAlerts: boolean;
+}
+
+export const DEFAULT_NOTIFICATION_PREFERENCES: NotificationPreferences = {
+  inApp: true,
+  email: true,
+  reportUpdates: true,
+  rewardAlerts: true,
+};
