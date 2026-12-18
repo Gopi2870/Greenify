@@ -91,3 +91,31 @@ export async function assignUserRole(userId: string, role: UserRole): Promise<vo
     throw new AppError(error.message, "UNKNOWN_ERROR", undefined, error);
   }
 }
+
+export interface UserRoleEntry {
+  user_id: string;
+  role: UserRole;
+  created_at: string;
+}
+
+export async function getUsersByRole(role: UserRole): Promise<UserRoleEntry[]> {
+  const { data, error } = await (supabase as unknown as {
+    from: (table: string) => {
+      select: (cols: string) => {
+        eq: (col: string, val: string) => Promise<{
+          data: UserRoleEntry[] | null;
+          error: { message: string } | null;
+        }>;
+      };
+    };
+  })
+    .from("user_roles")
+    .select("user_id, role, created_at")
+    .eq("role", role);
+
+  if (error) {
+    throw new AppError(error.message, "UNKNOWN_ERROR", undefined, error);
+  }
+
+  return data ?? [];
+}
