@@ -102,3 +102,19 @@ export function clusterReportsByRadius<T extends GeoReportCandidate>(
   }
   return clusters;
 }
+
+export interface RegionZone extends GeoBounds {
+  id: string;
+  name: string;
+}
+
+export function computeRegionPollutionCounts(
+  reports: Pick<GeoReportCandidate, "latitude" | "longitude">[],
+  regions: RegionZone[]
+): { regionId: string; regionName: string; count: number }[] {
+  return regions.map((region) => ({
+    regionId: region.id,
+    regionName: region.name,
+    count: reports.filter((r) => isWithinServiceBounds(r.latitude, r.longitude, region)).length,
+  }));
+}
