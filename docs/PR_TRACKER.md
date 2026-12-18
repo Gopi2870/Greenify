@@ -21,4 +21,5 @@
 | 017 | Implement citizen, mediator, worker, and admin role provisioning | `feature/greenify-pr-017-role-provisioning` | `f05d105` | https://github.com/Gopi2870/Greenify/pull/17 | Created | Merged |
 | 018 | Add session persistence and expiration handling | `feature/greenify-pr-018-session-expiration` | `9803e89` | https://github.com/Gopi2870/Greenify/pull/18 | Created | Merged |
 | 019 | Implement account suspension and activation controls | `feature/greenify-pr-019-account-status` | `4bf3b82` | https://github.com/Gopi2870/Greenify/pull/19 | Created | Merged |
-| 020 | Add database RLS policies and authorization tests | `feature/greenify-pr-020-rls-auth-tests` | Pending | Pending | In Progress | Pending |
+| 020 | Add database RLS policies and authorization tests | `feature/greenify-pr-020-rls-auth-tests` | `e997b88` | https://github.com/Gopi2870/Greenify/pull/20 | Created | Merged |
+| 021 | Implement complete waste-report submission workflow | `feature/greenify-pr-021-report-submission` | Pending | Pending | In Progress | Pending |
