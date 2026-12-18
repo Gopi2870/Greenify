@@ -42,4 +42,5 @@
 | 038 | Implement mediator-to-worker task assignment | `feature/greenify-pr-038-worker-assignment` | `61206f4` | https://github.com/Gopi2870/Greenify/pull/38 | Created | Merged |
 | 039 | Build verification activity history | `feature/greenify-pr-039-verification-history` | `2d97e9e` | https://github.com/Gopi2870/Greenify/pull/39 | Created | Merged |
 | 040 | Implement mediator performance analytics | `feature/greenify-pr-040-mediator-analytics` | `967ab8f` | https://github.com/Gopi2870/Greenify/pull/40 | Created | Merged |
-| 041 | Build the municipal worker dashboard | `feature/greenify-pr-041-worker-dashboard` | Pending | Pending | In Progress | Pending |
+| 041 | Build the municipal worker dashboard | `feature/greenify-pr-041-worker-dashboard` | `5832325` | https://github.com/Gopi2870/Greenify/pull/41 | Created | Merged |
+| 042 | Implement worker task assignment retrieval | `feature/greenify-pr-042-worker-tasks` | Pending | Pending | In Progress | Pending |
