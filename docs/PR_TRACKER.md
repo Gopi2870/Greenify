@@ -79,4 +79,5 @@
 | 075 | Prevent duplicate reward issuance through idempotent transactions | `feature/greenify-pr-075-idempotent-rewards` | `3d0f0c8` | https://github.com/Gopi2870/Greenify/pull/75 | Created | Merged |
 | 076 | Build reward redemption workflows | `feature/greenify-pr-076-reward-redemption` | `f1fd017` | https://github.com/Gopi2870/Greenify/pull/76 | Created | Merged |
 | 077 | Implement subscription plan management | `feature/greenify-pr-077-subscriptions` | `3f02f4a` | https://github.com/Gopi2870/Greenify/pull/77 | Created | Merged |
-| 078 | Add subscription benefit enforcement | `feature/greenify-pr-078-subscription-benefits` | Pending | Pending | In Progress | Pending |
+| 078 | Add subscription benefit enforcement | `feature/greenify-pr-078-subscription-benefits` | `d4032eb` | https://github.com/Gopi2870/Greenify/pull/78 | Created | Merged |
+| 079 | Build citizen leaderboard and eco-impact scoring | `feature/greenify-pr-079-eco-leaderboard` | Pending | Pending | In Progress | Pending |
