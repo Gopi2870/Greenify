@@ -35,3 +35,34 @@ export async function getAdminOverviewStats(): Promise<AdminOverviewStats> {
     completedTasks: tasksRes.count ?? 0,
   };
 }
+
+import type { AccountStatus } from "@/lib/accountStatus";
+
+export async function setAccountStatus(
+  userId: string,
+  status: AccountStatus,
+  reason?: string
+): Promise<void> {
+  const { data: userData, error: userError } = await supabase.auth.getUser();
+  if (userError || !userData.user) {
+    throw new AppError("Authentication required", "AUTH_ERROR", 401, userError);
+  }
+
+  const { error } = await (supabase as unknown as {
+    from: (table: string) => {
+      upsert: (values: Record<string, unknown>) => Promise<{ error: { message: string } | null }>;
+    };
+  })
+    .from("account_status")
+    .upsert({
+      user_id: userId,
+      status,
+      reason: reason ?? null,
+      updated_by: userData.user.id,
+      updated_at: new Date().toISOString(),
+    });
+
+  if (error) {
+    throw new AppError(error.message, "UNKNOWN_ERROR", undefined, error);
+  }
+}
