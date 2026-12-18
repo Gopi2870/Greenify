@@ -15,4 +15,5 @@
 | 011 | Improve Supabase authentication integration | `feature/greenify-pr-011-supabase-auth` | `acf9b34` | https://github.com/Gopi2870/Greenify/pull/11 | Created | Merged |
 | 012 | Implement registration and email verification | `feature/greenify-pr-012-registration` | `dd0190d` | https://github.com/Gopi2870/Greenify/pull/12 | Created | Merged |
 | 013 | Implement secure login and logout flows | `feature/greenify-pr-013-login-logout` | `92ec13c` | https://github.com/Gopi2870/Greenify/pull/13 | Created | Merged |
-| 014 | Implement password reset and recovery | `feature/greenify-pr-014-password-reset` | Pending | Pending | In Progress | Pending |
+| 014 | Implement password reset and recovery | `feature/greenify-pr-014-password-reset` | `80a6813` | https://github.com/Gopi2870/Greenify/pull/14 | Created | Merged |
+| 015 | Build role-based authorization middleware and route guards | `feature/greenify-pr-015-route-guards` | Pending | Pending | In Progress | Pending |
