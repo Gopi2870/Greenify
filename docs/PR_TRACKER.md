@@ -32,4 +32,5 @@
 | 028 | Implement report editing and cancellation rules | `feature/greenify-pr-028-report-edit-cancel` | `af24cf3` | https://github.com/Gopi2870/Greenify/pull/28 | Created | Merged |
 | 029 | Add report filtering, sorting, and pagination | `feature/greenify-pr-029-report-query` | `4204292` | https://github.com/Gopi2870/Greenify/pull/29 | Created | Merged |
 | 030 | Build citizen feedback and complaint submission | `feature/greenify-pr-030-feedback-complaints` | `477589a` | https://github.com/Gopi2870/Greenify/pull/30 | Created | Merged |
-| 031 | Build the mediator verification dashboard | `feature/greenify-pr-031-mediator-queue` | Pending | Pending | In Progress | Pending |
+| 031 | Build the mediator verification dashboard | `feature/greenify-pr-031-mediator-queue` | `769b913` | https://github.com/Gopi2870/Greenify/pull/31 | Created | Merged |
+| 032 | Implement real-time incoming report updates | `feature/greenify-pr-032-realtime-reports` | Pending | Pending | In Progress | Pending |
