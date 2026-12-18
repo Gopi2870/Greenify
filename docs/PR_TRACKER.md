@@ -17,4 +17,5 @@
 | 013 | Implement secure login and logout flows | `feature/greenify-pr-013-login-logout` | `92ec13c` | https://github.com/Gopi2870/Greenify/pull/13 | Created | Merged |
 | 014 | Implement password reset and recovery | `feature/greenify-pr-014-password-reset` | `80a6813` | https://github.com/Gopi2870/Greenify/pull/14 | Created | Merged |
 | 015 | Build role-based authorization middleware and route guards | `feature/greenify-pr-015-route-guards` | `f1d28fb` | https://github.com/Gopi2870/Greenify/pull/15 | Created | Merged |
-| 016 | Create secure user profile management | `feature/greenify-pr-016-profile-management` | Pending | Pending | In Progress | Pending |
+| 016 | Create secure user profile management | `feature/greenify-pr-016-profile-management` | `dd232b5` | https://github.com/Gopi2870/Greenify/pull/16 | Created | Merged |
+| 017 | Implement citizen, mediator, worker, and admin role provisioning | `feature/greenify-pr-017-role-provisioning` | Pending | Pending | In Progress | Pending |
