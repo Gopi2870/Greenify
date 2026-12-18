@@ -51,4 +51,5 @@
 | 047 | Implement before-cleanup photograph submission | `feature/greenify-pr-047-before-photo` | `10a98f9` | https://github.com/Gopi2870/Greenify/pull/47 | Created | Merged |
 | 048 | Implement after-cleanup photograph submission | `feature/greenify-pr-048-after-photo` | `8a9419c` | https://github.com/Gopi2870/Greenify/pull/48 | Created | Merged |
 | 049 | Build task completion and verification workflow | `feature/greenify-pr-049-task-completion` | `f0f9449` | https://github.com/Gopi2870/Greenify/pull/49 | Created | Merged |
-| 050 | Implement worker productivity and attendance reports | `feature/greenify-pr-050-worker-productivity` | Pending | Pending | In Progress | Pending |
+| 050 | Implement worker productivity and attendance reports | `feature/greenify-pr-050-worker-productivity` | `bced8b3` | https://github.com/Gopi2870/Greenify/pull/50 | Created | Merged |
+| 051 | Improve the administrator overview dashboard | `feature/greenify-pr-051-admin-overview` | Pending | Pending | In Progress | Pending |
