@@ -48,3 +48,39 @@ export async function getReportById(reportId: string): Promise<WasteReportRecord
 
   return data;
 }
+
+export async function updateReportStatus(
+  reportId: string,
+  nextStatus: "approved" | "rejected"
+): Promise<WasteReportRecord> {
+  const { data, error } = await (supabase as unknown as {
+    from: (table: string) => {
+      update: (values: Record<string, unknown>) => {
+        eq: (col: string, val: string) => {
+          select: () => {
+            single: () => Promise<{ data: WasteReportRecord | null; error: { message: string } | null }>;
+          };
+        };
+      };
+    };
+  })
+    .from("waste_reports")
+    .update({ status: nextStatus, updated_at: new Date().toISOString() })
+    .eq("id", reportId)
+    .select()
+    .single();
+
+  if (error || !data) {
+    throw new AppError(error?.message ?? `Failed to mark report as ${nextStatus}`, "UNKNOWN_ERROR", undefined, error);
+  }
+
+  return data;
+}
+
+export function approveReport(reportId: string): Promise<WasteReportRecord> {
+  return updateReportStatus(reportId, "approved");
+}
+
+export function rejectReport(reportId: string): Promise<WasteReportRecord> {
+  return updateReportStatus(reportId, "rejected");
+}
