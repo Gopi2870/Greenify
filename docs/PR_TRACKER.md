@@ -9,4 +9,5 @@
 | 005 | Improve reusable component architecture | `feature/greenify-pr-005-reusable-components` | `96e11cd` | https://github.com/Gopi2870/Greenify/pull/5 | Created | Merged |
 | 006 | Standardize API and Supabase service layers | `feature/greenify-pr-006-supabase-service-layer` | `de7a0fa` | https://github.com/Gopi2870/Greenify/pull/6 | Created | Merged |
 | 007 | Introduce consistent application logging | `feature/greenify-pr-007-logging` | `7feb88a` | https://github.com/Gopi2870/Greenify/pull/7 | Created | Merged |
-| 008 | Improve route organization and protected layouts | `feature/greenify-pr-008-route-organization` | Pending | Pending | In Progress | Pending |
+| 008 | Improve route organization and protected layouts | `feature/greenify-pr-008-route-organization` | `edbdf10` | https://github.com/Gopi2870/Greenify/pull/8 | Created | Merged |
+| 009 | Establish shared validation schemas | `feature/greenify-pr-009-validation-schemas` | Pending | Pending | In Progress | Pending |
