@@ -119,3 +119,27 @@ export async function getUsersByRole(role: UserRole): Promise<UserRoleEntry[]> {
 
   return data ?? [];
 }
+
+import type { CleanupTaskRecord } from "@/services/worker";
+
+export async function getAllCleanupTasks(): Promise<CleanupTaskRecord[]> {
+  const { data, error } = await (supabase as unknown as {
+    from: (table: string) => {
+      select: (cols: string) => {
+        order: (col: string, opts: { ascending: boolean }) => Promise<{
+          data: CleanupTaskRecord[] | null;
+          error: { message: string } | null;
+        }>;
+      };
+    };
+  })
+    .from("cleanup_tasks")
+    .select("*")
+    .order("assigned_at", { ascending: false });
+
+  if (error) {
+    throw new AppError(error.message, "UNKNOWN_ERROR", undefined, error);
+  }
+
+  return data ?? [];
+}

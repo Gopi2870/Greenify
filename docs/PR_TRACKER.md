@@ -56,4 +56,5 @@
 | 052 | Implement citizen administration | `feature/greenify-pr-052-citizen-admin` | `4df14df` | https://github.com/Gopi2870/Greenify/pull/52 | Created | Merged |
 | 053 | Implement mediator administration | `feature/greenify-pr-053-mediator-admin` | `636476c` | https://github.com/Gopi2870/Greenify/pull/53 | Created | Merged |
 | 054 | Implement municipal worker administration | `feature/greenify-pr-054-worker-admin` | `ea14549` | https://github.com/Gopi2870/Greenify/pull/54 | Created | Merged |
-| 055 | Build regional and zone management | `feature/greenify-pr-055-regions` | Pending | Pending | In Progress | Pending |
+| 055 | Build regional and zone management | `feature/greenify-pr-055-regions` | `10b2c9a` | https://github.com/Gopi2870/Greenify/pull/55 | Created | Merged |
+| 056 | Implement centralized task management | `feature/greenify-pr-056-task-management` | Pending | Pending | In Progress | Pending |
