@@ -53,4 +53,5 @@
 | 049 | Build task completion and verification workflow | `feature/greenify-pr-049-task-completion` | `f0f9449` | https://github.com/Gopi2870/Greenify/pull/49 | Created | Merged |
 | 050 | Implement worker productivity and attendance reports | `feature/greenify-pr-050-worker-productivity` | `bced8b3` | https://github.com/Gopi2870/Greenify/pull/50 | Created | Merged |
 | 051 | Improve the administrator overview dashboard | `feature/greenify-pr-051-admin-overview` | `eb967d0` | https://github.com/Gopi2870/Greenify/pull/51 | Created | Merged |
-| 052 | Implement citizen administration | `feature/greenify-pr-052-citizen-admin` | Pending | Pending | In Progress | Pending |
+| 052 | Implement citizen administration | `feature/greenify-pr-052-citizen-admin` | `4df14df` | https://github.com/Gopi2870/Greenify/pull/52 | Created | Merged |
+| 053 | Implement mediator administration | `feature/greenify-pr-053-mediator-admin` | Pending | Pending | In Progress | Pending |
