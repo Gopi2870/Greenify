@@ -20,4 +20,5 @@
 | 016 | Create secure user profile management | `feature/greenify-pr-016-profile-management` | `dd232b5` | https://github.com/Gopi2870/Greenify/pull/16 | Created | Merged |
 | 017 | Implement citizen, mediator, worker, and admin role provisioning | `feature/greenify-pr-017-role-provisioning` | `f05d105` | https://github.com/Gopi2870/Greenify/pull/17 | Created | Merged |
 | 018 | Add session persistence and expiration handling | `feature/greenify-pr-018-session-expiration` | `9803e89` | https://github.com/Gopi2870/Greenify/pull/18 | Created | Merged |
-| 019 | Implement account suspension and activation controls | `feature/greenify-pr-019-account-status` | Pending | Pending | In Progress | Pending |
+| 019 | Implement account suspension and activation controls | `feature/greenify-pr-019-account-status` | `4bf3b82` | https://github.com/Gopi2870/Greenify/pull/19 | Created | Merged |
+| 020 | Add database RLS policies and authorization tests | `feature/greenify-pr-020-rls-auth-tests` | Pending | Pending | In Progress | Pending |
