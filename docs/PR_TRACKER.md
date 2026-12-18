@@ -48,4 +48,5 @@
 | 044 | Build task progress tracking | `feature/greenify-pr-044-task-progress` | `feae5be` | https://github.com/Gopi2870/Greenify/pull/44 | Created | Merged |
 | 045 | Implement Mapbox cleanup navigation | `feature/greenify-pr-045-mapbox-navigation` | `28c23a4` | https://github.com/Gopi2870/Greenify/pull/45 | Created | Merged |
 | 046 | Add permission-controlled worker location updates | `feature/greenify-pr-046-worker-location` | `ed5371b` | https://github.com/Gopi2870/Greenify/pull/46 | Created | Merged |
-| 047 | Implement before-cleanup photograph submission | `feature/greenify-pr-047-before-photo` | Pending | Pending | In Progress | Pending |
+| 047 | Implement before-cleanup photograph submission | `feature/greenify-pr-047-before-photo` | `10a98f9` | https://github.com/Gopi2870/Greenify/pull/47 | Created | Merged |
+| 048 | Implement after-cleanup photograph submission | `feature/greenify-pr-048-after-photo` | Pending | Pending | In Progress | Pending |
